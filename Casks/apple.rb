@@ -6,25 +6,25 @@ cask "apple" do
     end
   end
 
-  version "0.6.0"
+  version "1.0.0"
 
   on_macos do
     on_arm do
-      sha256 "739faa4a5a362729deeeb6675b3df6c61f054a7955b8f9fa4b9d4f56dcf1251a"
+      sha256 "43cd8c58e666c50828d5f608e67414b1b78e85d64a8c268ebca9fcd4dca1447d"
       url "https://github.com/AhmedOsman00/terraform-provider-apple/releases/download/cli-v#{version}/apple_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "cf680c130476385f870e98404658d1b3ddfea8b343d5e62fc8039a44dca31607"
+      sha256 "8994afca19d14adec72183b1b9a56de95f921eee26545d560355976f0bf7da22"
       url "https://github.com/AhmedOsman00/terraform-provider-apple/releases/download/cli-v#{version}/apple_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "34f31d42c016c8fb2398e7ff8d9053f06ba67608e5158d4394e9056bda776116"
+      sha256 "a14c69095b6ab409cfb58a61a04d1cc33b93e6774e25296075d88bd6612f4fde"
       url "https://github.com/AhmedOsman00/terraform-provider-apple/releases/download/cli-v#{version}/apple_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "4c01ab571ab30790a1dd3b36df339e83977bea7b3039208b280cb003da63e3cf"
+      sha256 "85f4efb6fe687eb4b818fd2852f16f36767cf7e806fd3a70934babb8cb22f609"
       url "https://github.com/AhmedOsman00/terraform-provider-apple/releases/download/cli-v#{version}/apple_#{version}_linux_amd64.tar.gz"
     end
   end
